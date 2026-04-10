@@ -2,45 +2,45 @@
 arch = "x86_64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "eaaa25d533b9c2d65835e882561c6d64f70c970b"
+git-tree-sha1 = "39d47b7f16bc399c4a6f1e593486983370716e40"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cuQuantum.download]]
-    sha256 = "163568c3069aefac7fa5a8fe4ac9e6bdb6ebba1935f10ebffd181f5e544fc9df"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.1.0+0/cuQuantum.v26.1.0.x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    sha256 = "3cd1e6838768147b4a7528fa2a183aba71f2eb6f916390c7df241b2903eef9f7"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[cuQuantum]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "ec17759e4efa4297c4a31f67b956a32e56989f08"
+git-tree-sha1 = "d1fe2d8e86045c5abcf5fe0380564a6a5e9da237"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cuQuantum.download]]
-    sha256 = "77b084df5115e9b3e304d09beb887f5718dd5ea95213d0d9beddc5b73d93eb40"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.1.0+0/cuQuantum.v26.1.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    sha256 = "a9d5a197d10311bfae3eb3c530fd3371bfcc9c6833a2e9d2db8b52f185c9cde2"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[cuQuantum]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "de70ff7e9066fbfc6010586582002aa4985d1d60"
+git-tree-sha1 = "2826401da9eeee2635c1a12e147d80ac850e379e"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cuQuantum.download]]
-    sha256 = "50ebb950f3237006e19cf10a05d159febb27fd64c0d02464e12663b2870e55cf"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.1.0+0/cuQuantum.v26.1.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "c9ca239cae7db50d75c67e1478623ceb826fd08393e4faaf914a2d72775b2d88"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[cuQuantum]]
 arch = "aarch64"
 cuda = "13.0"
-git-tree-sha1 = "4d8c9f0130eed03d16f77838479ae2421309b685"
+git-tree-sha1 = "d9e67ee7f514edfb6493abf601d56a03b215efc0"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[cuQuantum.download]]
-    sha256 = "77d94956cbfebd4786d6592dc60b641ebb00c4bbc1b3d843b0c77e1664569ddb"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.1.0+0/cuQuantum.v26.1.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "bc8df246518d88318e2c43da1e9e43bfd1c4e62f8a843e71e03fa87783315c59"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
