@@ -9,7 +9,7 @@ os = "linux"
 
     [[cuQuantum.download]]
     sha256 = "3cd1e6838768147b4a7528fa2a183aba71f2eb6f916390c7df241b2903eef9f7"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+1/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[cuQuantum]]
 arch = "aarch64"
 cuda = "12.0"
@@ -21,7 +21,7 @@ os = "linux"
 
     [[cuQuantum.download]]
     sha256 = "a9d5a197d10311bfae3eb3c530fd3371bfcc9c6833a2e9d2db8b52f185c9cde2"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+1/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[cuQuantum]]
 arch = "x86_64"
 cuda = "13.0"
@@ -32,7 +32,7 @@ os = "linux"
 
     [[cuQuantum.download]]
     sha256 = "c9ca239cae7db50d75c67e1478623ceb826fd08393e4faaf914a2d72775b2d88"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+1/cuQuantum.v26.3.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[cuQuantum]]
 arch = "aarch64"
 cuda = "13.0"
@@ -43,4 +43,4 @@ os = "linux"
 
     [[cuQuantum.download]]
     sha256 = "bc8df246518d88318e2c43da1e9e43bfd1c4e62f8a843e71e03fa87783315c59"
-    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+0/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/cuQuantum_jll.jl/releases/download/cuQuantum-v26.3.0+1/cuQuantum.v26.3.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
