@@ -4,13 +4,25 @@ export libcudensitymat, libcupauliprop, libcustabilizer, libcustatevec, libcuten
 using CUDA_Runtime_jll
 using CUTENSOR_jll
 JLLWrappers.@generate_wrapper_header("cuQuantum")
+JLLWrappers.@declare_library_product(libcustatevec, "libcustatevec.so.1")
+JLLWrappers.@declare_library_product(libcutensornet, "libcutensornet.so.2")
 JLLWrappers.@declare_library_product(libcudensitymat, "libcudensitymat.so.0")
 JLLWrappers.@declare_library_product(libcupauliprop, "libcupauliprop.so.0")
 JLLWrappers.@declare_library_product(libcustabilizer, "libcustabilizer.so.0")
-JLLWrappers.@declare_library_product(libcustatevec, "libcustatevec.so.1")
-JLLWrappers.@declare_library_product(libcutensornet, "libcutensornet.so.2")
 function __init__()
     JLLWrappers.@generate_init_header(CUDA_Runtime_jll, CUTENSOR_jll)
+    JLLWrappers.@init_library_product(
+        libcustatevec,
+        "lib/libcustatevec.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
+    JLLWrappers.@init_library_product(
+        libcutensornet,
+        "lib/libcutensornet.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
+    )
+
     JLLWrappers.@init_library_product(
         libcudensitymat,
         "lib/libcudensitymat.so",
@@ -26,18 +38,6 @@ function __init__()
     JLLWrappers.@init_library_product(
         libcustabilizer,
         "lib/libcustabilizer.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcustatevec,
-        "lib/libcustatevec.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
-    JLLWrappers.@init_library_product(
-        libcutensornet,
-        "lib/libcutensornet.so",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
